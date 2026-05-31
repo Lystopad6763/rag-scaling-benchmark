@@ -1,0 +1,28 @@
+# Secrets (HF_TOKEN, OPENAI_API_KEY)
+.env
+
+# Virtual environment
+.venv/
+
+# Cached MS MARCO corpus (regenerated via data_loader.py)
+cache/
+template/cache/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Benchmark intermediate / regenerable artifacts
+results/*.log
+results/scaling_checkpoint*.csv
+
+# Personal project journal (not for public repo)
+JOURNAL.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

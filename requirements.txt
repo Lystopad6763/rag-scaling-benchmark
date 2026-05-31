@@ -1,0 +1,24 @@
+# Data and metrics (needed by template files)
+datasets==4.8.5
+
+# Embeddings
+openai>=1.30.0                          # text-embedding-3-small (1536d) via API
+sentence-transformers==5.5.1           # bge-small local model (comparison only)
+# torch CPU-only — install separately (not on PyPI):
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# Vector index
+faiss-cpu==1.14.2          # HNSW fix
+
+# Hybrid retrieval (fix)
+rank-bm25==0.2.2           # BM25 sparse retrieval
+
+# Analysis and visualization
+numpy==2.4.6
+pandas==3.0.3
+matplotlib==3.10.9
+
+# System measurements (RAM, throughput)
+psutil==7.2.2
+
+python-dotenv>=1.0
